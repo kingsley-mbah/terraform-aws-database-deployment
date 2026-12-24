@@ -40,7 +40,7 @@ The module uses existing private subnets across at least two Availability Zones.
 ## Run locally
 
 ```bash
-git clone https://github.com/docking2031-coder/terraform-aws-database-deployment.git
+git clone https://github.com/kingsley-mbah/terraform-aws-database-deployment.git
 cd terraform-aws-database-deployment
 aws sts get-caller-identity
 aws rds describe-db-engine-versions --engine aurora-postgresql --region us-east-1 --query 'DBEngineVersions[].EngineVersion' --output table
