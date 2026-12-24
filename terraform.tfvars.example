@@ -1,0 +1,15 @@
+aws_region = "us-east-1"
+
+deployment = {
+  name                  = "aurora-pg-portfolio"
+  vpc_id                = "vpc-REPLACE"
+  subnet_ids            = ["subnet-REPLACE-A", "subnet-REPLACE-B"]
+  application_sg_id     = "sg-REPLACE"
+  engine_version        = "REPLACE-WITH-SUPPORTED-VERSION"
+  instance_class        = "db.r6g.large"
+  reader_count          = 0
+  backup_retention_days = 7
+  deletion_protection   = true
+  final_snapshot_id     = "aurora-pg-portfolio-final-001"
+  environment           = "lab"
+}
