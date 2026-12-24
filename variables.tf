@@ -6,7 +6,7 @@ variable "aws_region" {
 
 variable "deployment" {
   description = "Aurora deployment settings. Supply existing private network resources."
-  type        = object({
+  type = object({
     name                  = string
     vpc_id                = string
     subnet_ids            = set(string)
